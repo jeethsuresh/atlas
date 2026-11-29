@@ -1,0 +1,26 @@
+{
+  "name": "Atlas",
+  "slug": "atlas",
+  "repository": "https://github.com/jeethsuresh/atlas",
+  "canonical": "https://jeethsuresh.github.io/atlas/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "9e47222bb56a5e1358970b9595e2b4eabeca73d2",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "OpenStreetMap / Leaflet",
+      "Map display and community-maintained place data."
+    ],
+    [
+      "Nominatim / Photon / OSRM",
+      "Address and place search, street geometry and driving routes through a bounded backend proxy."
+    ],
+    [
+      "Gravitas PKCE",
+      "Optional account sign-in for saved-state synchronization and friend access."
+    ]
+  ]
+}
