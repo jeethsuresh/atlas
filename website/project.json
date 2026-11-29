@@ -1,0 +1,76 @@
+{
+  "name": "Atlas",
+  "category": "Maps & places",
+  "headline": "A map that feels like yours.",
+  "description": "Save places, organize lists, trace streets and plan routes on OpenStreetMap. When you choose, share your current location with accepted friends while Atlas is open.",
+  "platforms": [
+    "Android",
+    "Web"
+  ],
+  "features": [
+    [
+      "Keep your places",
+      "Search addresses and businesses, save a place into multiple lists, rename collections and manage your own pins."
+    ],
+    [
+      "Trace a route",
+      "Plan driving directions, save routes, highlight named streets or draw a personal path. Map layers can be toggled independently."
+    ],
+    [
+      "Start without an account",
+      "Guest lists and highlights stay on the device. Gravitas sign-in connects saved map state across web and Android."
+    ],
+    [
+      "Share by choice",
+      "Friend invitations are single-use and time limited. Location sharing requires consent, runs in the foreground and expires after updates stop."
+    ]
+  ],
+  "connections": [
+    [
+      "OpenStreetMap / Leaflet",
+      "Map display and community-maintained place data."
+    ],
+    [
+      "Nominatim / Photon / OSRM",
+      "Address and place search, street geometry and driving routes through a bounded backend proxy."
+    ],
+    [
+      "Gravitas PKCE",
+      "Optional account sign-in for saved-state synchronization and friend access."
+    ]
+  ],
+  "note": "Atlas stores the latest shared location, without location history. Offline map packs, live traffic and public transit schedules are outside its current scope.",
+  "accent": "#a9dfc8",
+  "icon": "atlas.svg",
+  "live": "https://maps.gravitas.cool",
+  "evidence": [
+    "README.md"
+  ],
+  "slug": "atlas",
+  "repository": "https://github.com/jeethsuresh/atlas",
+  "canonical": "https://jeethsuresh.github.io/atlas/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "9e47222bb56a5e1358970b9595e2b4eabeca73d2",
+  "store_listing": true,
+  "store_url": "https://apps.gravitas.cool/apps/atlas",
+  "store_label": "View in Bazaar",
+  "icon_file": "product.svg",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}
