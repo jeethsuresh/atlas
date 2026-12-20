@@ -1,3 +1,6 @@
+import java.time.LocalDate
+import java.time.ZoneOffset
+
 plugins { id("com.android.application") }
 val releaseStore = System.getenv("STORE_KEYSTORE")
 android {
@@ -7,8 +10,9 @@ android {
   applicationId = "cool.gravitas.atlas"
   minSdk = 26
   targetSdk = 36
-  versionCode = 5
-  versionName = "1.1.1"
+  buildConfigField("String", "RELEASE_DATE", "\"${LocalDate.now(ZoneOffset.UTC)}\"")
+  versionCode = 6
+  versionName = "1.1.2"
  }
  compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
  buildFeatures { buildConfig = true }

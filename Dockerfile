@@ -6,6 +6,8 @@ COPY . .
 FROM base AS test
 RUN go test -race ./... && go vet ./...
 FROM base AS build
+RUN version=$(sed -n 's/.*"version": "\([^"]*\)".*/\1/p' changelog.json) && test -n "$version" && \
+    sed -i "s/__ATLAS_VERSION__/$version/g; s/__ATLAS_DATE__/$(date -u +%F)/g" web/index.html
 RUN CGO_ENABLED=1 go build -trimpath -ldflags='-s -w' -o /atlas ./cmd/atlas
 FROM debian:bookworm-slim
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates && rm -rf /var/lib/apt/lists/*
